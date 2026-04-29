@@ -9,6 +9,7 @@ import ExperienceSection from './sections/ExperienceSection';
 import TechnicalSkillsSection from './sections/TechnicalSkillsSection';
 import WorksSection from './sections/WorksSection';
 import ContactSection from './sections/ContactSection';
+import PortfolioChatbot from './components/PortfolioChatbot';
 
 const ParticleField = lazy(() => import('./components/ParticleField'));
 
@@ -53,6 +54,7 @@ export default function App() {
         <WorksSection />
         <ContactSection />
       </main>
+      <PortfolioChatbot />
     </div>
   );
 }
